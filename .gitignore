@@ -1,0 +1,8 @@
+node_modules/
+out/
+.next/
+.env
+*.pyc
+__pycache__/
+.venv/
+venv/
